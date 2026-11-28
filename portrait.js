@@ -1,6 +1,7 @@
 /* Interactive particle portrait.
    The photo is rebuilt from thousands of tiny pixels. Moving the mouse (or touching)
    scatters them; they spring back into the face. Scrolling bursts them apart. */
+
 (function () {
   "use strict";
 
