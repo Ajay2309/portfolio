@@ -1,6 +1,5 @@
 # Ajay Vishwakarma — Portfolio
 
-
 ## Structure
 
 ```
