@@ -331,6 +331,7 @@ h1 { font: 700 clamp(46px, 8.4vw, 108px)/0.98 var(--sans); letter-spacing: -0.03
 .hl-top::before { content: "●"; margin-right: 6px; font-size: 7px; animation: pulse 1.4s infinite; }
 .hl-side { right: 8px; top: 50%; transform-origin: right center; writing-mode: vertical-rl; color: rgba(61, 245, 196, .55); font-size: 8.5px; }
 
+
 /* ---------- Parallax layers ---------- */
 .orb { position: fixed; z-index: 0; border-radius: 50%; pointer-events: none; filter: blur(70px); will-change: translate; }
 .orb-a { width: 460px; height: 460px; top: 6%; right: 6%; background: radial-gradient(circle, rgba(61, 245, 196, .20), transparent 70%); }
